@@ -1,0 +1,119 @@
+17:58:44 stage A: expert demos, 600 episodes, seeds 0..599, action noise 0.1, clean labels
+17:59:49 expert demos {'n': 600, 'success': 0.485, 'crash': 0.15166666666666667, 'out_of_road': 0.36333333333333334, 'route_completion': 0.7181930510330421} transitions 205781
+18:00:11 true score ref_privileged_expert: success 0.627 crash 0.127 oor 0.247 rc 0.839
+18:00:11 stage B: teacher clone with DAgger (3 rounds)
+18:00:12   bc epoch 0 mse 0.0144
+18:00:13   bc epoch 10 mse 0.0022
+18:00:14   bc epoch 20 mse 0.0015
+18:00:16   bc epoch 30 mse 0.0012
+18:00:17   bc epoch 39 mse 0.0010
+18:00:59   dagger round 0 (beta 0.3) on-policy success 0.640
+18:01:00   bc epoch 0 mse 0.0118
+18:01:02   bc epoch 10 mse 0.0023
+18:01:03   bc epoch 20 mse 0.0016
+18:01:05   bc epoch 30 mse 0.0013
+18:01:07   bc epoch 39 mse 0.0011
+18:01:43   dagger round 1 (beta 0.1) on-policy success 0.637
+18:01:44   bc epoch 0 mse 0.0106
+18:01:46   bc epoch 10 mse 0.0025
+18:01:49   bc epoch 20 mse 0.0017
+18:01:52   bc epoch 30 mse 0.0014
+18:01:54   bc epoch 39 mse 0.0012
+18:02:30   dagger round 2 (beta 0.0) on-policy success 0.637
+18:02:31   bc epoch 0 mse 0.0099
+18:02:34   bc epoch 10 mse 0.0024
+18:02:37   bc epoch 20 mse 0.0018
+18:02:41   bc epoch 30 mse 0.0014
+18:02:43   bc epoch 39 mse 0.0012
+18:02:46 stage C: generation 0 BC policies
+18:02:46   bc epoch 0 mse 0.0477
+18:02:46   bc epoch 10 mse 0.0033
+18:02:47   bc epoch 20 mse 0.0023
+18:02:47   bc epoch 29 mse 0.0018
+18:02:47   bc epoch 0 mse 0.0198
+18:02:48   bc epoch 10 mse 0.0026
+18:02:50   bc epoch 20 mse 0.0020
+18:02:51   bc epoch 29 mse 0.0016
+18:02:51   bc epoch 0 mse 0.0198
+18:02:51   bc epoch 1 mse 0.0058
+18:02:51 stage C: generations 1 and 2 (DAgger from the BC policies)
+18:03:07   bc epoch 0 mse 0.0396
+18:03:08   bc epoch 10 mse 0.0039
+18:03:08   bc epoch 20 mse 0.0027
+18:03:09   bc epoch 29 mse 0.0022
+18:03:24   bc epoch 0 mse 0.0320
+18:03:25   bc epoch 10 mse 0.0039
+18:03:26   bc epoch 20 mse 0.0028
+18:03:26   bc epoch 29 mse 0.0025
+18:03:44   bc epoch 0 mse 0.0188
+18:03:46   bc epoch 10 mse 0.0028
+18:03:48   bc epoch 20 mse 0.0021
+18:03:49   bc epoch 29 mse 0.0018
+18:04:06   bc epoch 0 mse 0.0175
+18:04:07   bc epoch 10 mse 0.0030
+18:04:09   bc epoch 20 mse 0.0022
+18:04:11   bc epoch 29 mse 0.0019
+18:04:29   bc epoch 0 mse 0.0196
+18:04:29   bc epoch 3 mse 0.0045
+18:04:45   bc epoch 0 mse 0.0188
+18:04:45   bc epoch 3 mse 0.0047
+18:05:00   bc epoch 0 mse 0.0323
+18:05:01   bc epoch 10 mse 0.0038
+18:05:01   bc epoch 20 mse 0.0028
+18:05:02   bc epoch 29 mse 0.0022
+18:05:17   bc epoch 0 mse 0.0268
+18:05:18   bc epoch 10 mse 0.0038
+18:05:18   bc epoch 20 mse 0.0027
+18:05:19   bc epoch 29 mse 0.0022
+18:05:31 true score g0_teacher: success 0.600 crash 0.153 oor 0.247 rc 0.828
+18:05:44 rollouts g0_teacher: 150 episodes, 56090 transitions, train-seed success 0.633
+18:05:54 true score g0_teacher_noise15: success 0.307 crash 0.140 oor 0.553 rc 0.573
+18:06:06 rollouts g0_teacher_noise15: 150 episodes, 44225 transitions, train-seed success 0.367
+18:06:14 true score g0_teacher_noise35: success 0.127 crash 0.033 oor 0.840 rc 0.375
+18:06:24 rollouts g0_teacher_noise35: 150 episodes, 33237 transitions, train-seed success 0.107
+18:06:36 true score g0_bc25: success 0.580 crash 0.160 oor 0.260 rc 0.810
+18:06:48 rollouts g0_bc25: 150 episodes, 55190 transitions, train-seed success 0.593
+18:07:01 true score g0_bc100: success 0.627 crash 0.127 oor 0.247 rc 0.842
+18:07:13 rollouts g0_bc100: 150 episodes, 55298 transitions, train-seed success 0.587
+18:07:25 true score g0_bc100_early: success 0.587 crash 0.107 oor 0.307 rc 0.809
+18:07:37 rollouts g0_bc100_early: 150 episodes, 54528 transitions, train-seed success 0.613
+18:07:49 true score g1_dag1_bc25: success 0.587 crash 0.167 oor 0.247 rc 0.807
+18:07:57 rollouts g1_dag1_bc25: 50 episodes, 19604 transitions, train-seed success 0.580
+18:08:09 true score g1_dag1_bc100: success 0.627 crash 0.107 oor 0.267 rc 0.844
+18:08:15 rollouts g1_dag1_bc100: 50 episodes, 17589 transitions, train-seed success 0.560
+18:08:27 true score g1_dag1_early: success 0.613 crash 0.133 oor 0.253 rc 0.830
+18:08:33 rollouts g1_dag1_early: 50 episodes, 19427 transitions, train-seed success 0.640
+18:08:44 true score g1_dag1_bc25_s1: success 0.607 crash 0.147 oor 0.247 rc 0.822
+18:08:50 rollouts g1_dag1_bc25_s1: 50 episodes, 20427 transitions, train-seed success 0.680
+18:09:00 true score g1_dag1_bc100_noise10: success 0.473 crash 0.160 oor 0.367 rc 0.725
+18:09:06 rollouts g1_dag1_bc100_noise10: 50 episodes, 17211 transitions, train-seed success 0.560
+18:09:18 true score g2_dag2_bc25: success 0.620 crash 0.133 oor 0.247 rc 0.818
+18:09:24 rollouts g2_dag2_bc25: 50 episodes, 18764 transitions, train-seed success 0.580
+18:09:35 true score g2_dag2_bc100: success 0.607 crash 0.147 oor 0.247 rc 0.824
+18:09:42 rollouts g2_dag2_bc100: 50 episodes, 18410 transitions, train-seed success 0.580
+18:09:53 true score g2_dag2_early: success 0.593 crash 0.153 oor 0.253 rc 0.823
+18:10:01 rollouts g2_dag2_early: 50 episodes, 17794 transitions, train-seed success 0.560
+18:10:12 true score g2_dag2_bc25_s1: success 0.567 crash 0.153 oor 0.280 rc 0.813
+18:10:18 rollouts g2_dag2_bc25_s1: 50 episodes, 19025 transitions, train-seed success 0.680
+18:10:29 true score g2_dag2_bc100_noise10: success 0.460 crash 0.167 oor 0.373 rc 0.716
+18:10:34 rollouts g2_dag2_bc100_noise10: 50 episodes, 17644 transitions, train-seed success 0.480
+18:10:43 true score g4_teacher_lag3: success 0.127 crash 0.153 oor 0.740 rc 0.414
+18:10:47 rollouts g4_teacher_lag3: 50 episodes, 9342 transitions, train-seed success 0.100
+18:10:57 true score g4_teacher_steerbias: success 0.393 crash 0.120 oor 0.487 rc 0.588
+18:11:02 rollouts g4_teacher_steerbias: 50 episodes, 14757 transitions, train-seed success 0.420
+18:11:14 true score g4_teacher_aggressive: success 0.500 crash 0.267 oor 0.233 rc 0.780
+18:11:20 rollouts g4_teacher_aggressive: 50 episodes, 16059 transitions, train-seed success 0.540
+18:11:28 true score g4_bc100_lag2: success 0.347 crash 0.187 oor 0.513 rc 0.620
+18:11:33 rollouts g4_bc100_lag2: 50 episodes, 13064 transitions, train-seed success 0.300
+18:11:47 true score g4_dag2_timid: success 0.720 crash 0.093 oor 0.187 rc 0.885
+18:11:53 rollouts g4_dag2_timid: 50 episodes, 27912 transitions, train-seed success 0.740
+18:11:53 build done
+20:38:39 true score g3_ppo_500k: success 0.000 crash 0.000 oor 1.000 rc 0.018
+20:38:43 rollouts g3_ppo_500k: 50 episodes, 1004 transitions, train-seed success 0.000
+20:38:50 true score g3_ppo_1000k: success 0.000 crash 0.727 oor 0.453 rc 0.285
+20:38:54 rollouts g3_ppo_1000k: 50 episodes, 4419 transitions, train-seed success 0.000
+20:39:01 true score g3_ppo_2000k: success 0.013 crash 0.640 oor 0.493 rc 0.316
+20:39:06 rollouts g3_ppo_2000k: 50 episodes, 4463 transitions, train-seed success 0.020
+20:39:12 true score g3_ppo_3000k: success 0.007 crash 0.327 oor 0.820 rc 0.272
+20:39:17 rollouts g3_ppo_3000k: 50 episodes, 4277 transitions, train-seed success 0.000
+20:39:17 build done

@@ -1,0 +1,1216 @@
+{
+ "name": "g1_dag1_bc25_s1",
+ "spec": {
+  "type": "mlp",
+  "ckpt": "checkpoints/dag1_bc25_s1.npz"
+ },
+ "summary": {
+  "n": 150,
+  "success": 0.6066666666666667,
+  "crash": 0.14666666666666667,
+  "out_of_road": 0.24666666666666667,
+  "route_completion": 0.8217262061176098
+ },
+ "episodes": [
+  {
+   "seed": 10000,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9888418316396784,
+   "length": 467
+  },
+  {
+   "seed": 10001,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.5132525400949184,
+   "length": 237
+  },
+  {
+   "seed": 10002,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.7781538285321932,
+   "length": 371
+  },
+  {
+   "seed": 10003,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9798865807872152,
+   "length": 262
+  },
+  {
+   "seed": 10004,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9864903669568761,
+   "length": 410
+  },
+  {
+   "seed": 10005,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9876865362477197,
+   "length": 456
+  },
+  {
+   "seed": 10006,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9844892833216055,
+   "length": 341
+  },
+  {
+   "seed": 10007,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9891199555446855,
+   "length": 553
+  },
+  {
+   "seed": 10008,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9838488375822183,
+   "length": 432
+  },
+  {
+   "seed": 10009,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.6710016452412381,
+   "length": 265
+  },
+  {
+   "seed": 10010,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9860229904887348,
+   "length": 412
+  },
+  {
+   "seed": 10011,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9902085521720925,
+   "length": 680
+  },
+  {
+   "seed": 10012,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9847617694383186,
+   "length": 431
+  },
+  {
+   "seed": 10013,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9908066478310776,
+   "length": 455
+  },
+  {
+   "seed": 10014,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9911833516644113,
+   "length": 621
+  },
+  {
+   "seed": 10015,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9907413269414712,
+   "length": 600
+  },
+  {
+   "seed": 10016,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9820142739485677,
+   "length": 307
+  },
+  {
+   "seed": 10017,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.913223406909579,
+   "length": 461
+  },
+  {
+   "seed": 10018,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9862228409681922,
+   "length": 435
+  },
+  {
+   "seed": 10019,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9883661762156382,
+   "length": 461
+  },
+  {
+   "seed": 10020,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9884672877887278,
+   "length": 428
+  },
+  {
+   "seed": 10021,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9862090916813202,
+   "length": 392
+  },
+  {
+   "seed": 10022,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.8748587292337119,
+   "length": 368
+  },
+  {
+   "seed": 10023,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.6070631438463531,
+   "length": 264
+  },
+  {
+   "seed": 10024,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.986268177018909,
+   "length": 388
+  },
+  {
+   "seed": 10025,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.29194055617548326,
+   "length": 92
+  },
+  {
+   "seed": 10026,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9884398653218479,
+   "length": 447
+  },
+  {
+   "seed": 10027,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9861551678094341,
+   "length": 421
+  },
+  {
+   "seed": 10028,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9912548238820841,
+   "length": 614
+  },
+  {
+   "seed": 10029,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.5549078492558351,
+   "length": 218
+  },
+  {
+   "seed": 10030,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.38548995512116024,
+   "length": 156
+  },
+  {
+   "seed": 10031,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.7756012212309799,
+   "length": 248
+  },
+  {
+   "seed": 10032,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.12575455461457055,
+   "length": 73
+  },
+  {
+   "seed": 10033,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9868773661561975,
+   "length": 356
+  },
+  {
+   "seed": 10034,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9895520371159977,
+   "length": 534
+  },
+  {
+   "seed": 10035,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.33932292506282186,
+   "length": 174
+  },
+  {
+   "seed": 10036,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.30365897539925174,
+   "length": 170
+  },
+  {
+   "seed": 10037,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9911017966430011,
+   "length": 570
+  },
+  {
+   "seed": 10038,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9907460444525449,
+   "length": 456
+  },
+  {
+   "seed": 10039,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9889367835352625,
+   "length": 463
+  },
+  {
+   "seed": 10040,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9824704435276159,
+   "length": 334
+  },
+  {
+   "seed": 10041,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.99152619604,
+   "length": 573
+  },
+  {
+   "seed": 10042,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.18038524027288205,
+   "length": 84
+  },
+  {
+   "seed": 10043,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9859882306319557,
+   "length": 426
+  },
+  {
+   "seed": 10044,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.46616936571565876,
+   "length": 175
+  },
+  {
+   "seed": 10045,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9844021886368437,
+   "length": 324
+  },
+  {
+   "seed": 10046,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9836555938206611,
+   "length": 520
+  },
+  {
+   "seed": 10047,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9919367975164449,
+   "length": 453
+  },
+  {
+   "seed": 10048,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9890580073502251,
+   "length": 487
+  },
+  {
+   "seed": 10049,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.6443741191680394,
+   "length": 257
+  },
+  {
+   "seed": 10050,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.14033057074077535,
+   "length": 86
+  },
+  {
+   "seed": 10051,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.5521073127187518,
+   "length": 189
+  },
+  {
+   "seed": 10052,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9848390127822251,
+   "length": 352
+  },
+  {
+   "seed": 10053,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9832318742698598,
+   "length": 330
+  },
+  {
+   "seed": 10054,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9891737415312261,
+   "length": 506
+  },
+  {
+   "seed": 10055,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9914267410711634,
+   "length": 669
+  },
+  {
+   "seed": 10056,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9841229268189668,
+   "length": 372
+  },
+  {
+   "seed": 10057,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.991058875880072,
+   "length": 522
+  },
+  {
+   "seed": 10058,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9864946709540535,
+   "length": 330
+  },
+  {
+   "seed": 10059,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.7802315667761851,
+   "length": 525
+  },
+  {
+   "seed": 10060,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9861118963567352,
+   "length": 459
+  },
+  {
+   "seed": 10061,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9868619897149403,
+   "length": 391
+  },
+  {
+   "seed": 10062,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.8865692740427381,
+   "length": 477
+  },
+  {
+   "seed": 10063,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9875957971194004,
+   "length": 444
+  },
+  {
+   "seed": 10064,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9856848092122934,
+   "length": 418
+  },
+  {
+   "seed": 10065,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.8698823747845951,
+   "length": 673
+  },
+  {
+   "seed": 10066,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.991989779456642,
+   "length": 668
+  },
+  {
+   "seed": 10067,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.7819351683891638,
+   "length": 326
+  },
+  {
+   "seed": 10068,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9908393087042651,
+   "length": 468
+  },
+  {
+   "seed": 10069,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9894139555756082,
+   "length": 484
+  },
+  {
+   "seed": 10070,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9787372552694918,
+   "length": 295
+  },
+  {
+   "seed": 10071,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9925213471467186,
+   "length": 708
+  },
+  {
+   "seed": 10072,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9831698995005331,
+   "length": 372
+  },
+  {
+   "seed": 10073,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9900061703119567,
+   "length": 536
+  },
+  {
+   "seed": 10074,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.6205370357071643,
+   "length": 417
+  },
+  {
+   "seed": 10075,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9888165846488073,
+   "length": 522
+  },
+  {
+   "seed": 10076,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9881099881561083,
+   "length": 434
+  },
+  {
+   "seed": 10077,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9881608043275325,
+   "length": 511
+  },
+  {
+   "seed": 10078,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.8409390462951603,
+   "length": 384
+  },
+  {
+   "seed": 10079,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9891335267788571,
+   "length": 439
+  },
+  {
+   "seed": 10080,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.1916114955104057,
+   "length": 111
+  },
+  {
+   "seed": 10081,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.4647177580673364,
+   "length": 333
+  },
+  {
+   "seed": 10082,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.48793888347956954,
+   "length": 230
+  },
+  {
+   "seed": 10083,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.28186658095388817,
+   "length": 158
+  },
+  {
+   "seed": 10084,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.980312956645289,
+   "length": 312
+  },
+  {
+   "seed": 10085,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.8265584239392894,
+   "length": 446
+  },
+  {
+   "seed": 10086,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9879285290160708,
+   "length": 551
+  },
+  {
+   "seed": 10087,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9806079892849722,
+   "length": 315
+  },
+  {
+   "seed": 10088,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.7109914302007895,
+   "length": 349
+  },
+  {
+   "seed": 10089,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.8263153474111979,
+   "length": 282
+  },
+  {
+   "seed": 10090,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.32871743973452267,
+   "length": 179
+  },
+  {
+   "seed": 10091,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.48676517937829095,
+   "length": 205
+  },
+  {
+   "seed": 10092,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9819346157009547,
+   "length": 305
+  },
+  {
+   "seed": 10093,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.3935499040957349,
+   "length": 206
+  },
+  {
+   "seed": 10094,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.7851527398615197,
+   "length": 286
+  },
+  {
+   "seed": 10095,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9898184383872001,
+   "length": 458
+  },
+  {
+   "seed": 10096,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.620329085177359,
+   "length": 223
+  },
+  {
+   "seed": 10097,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.7136474191001265,
+   "length": 335
+  },
+  {
+   "seed": 10098,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9920144582333406,
+   "length": 569
+  },
+  {
+   "seed": 10099,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9852059685226937,
+   "length": 349
+  },
+  {
+   "seed": 10100,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9829757730980947,
+   "length": 324
+  },
+  {
+   "seed": 10101,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.989350691747749,
+   "length": 490
+  },
+  {
+   "seed": 10102,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9846569628647072,
+   "length": 338
+  },
+  {
+   "seed": 10103,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.2135147574014421,
+   "length": 102
+  },
+  {
+   "seed": 10104,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9860932634381049,
+   "length": 318
+  },
+  {
+   "seed": 10105,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.6814531821305271,
+   "length": 416
+  },
+  {
+   "seed": 10106,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9922458988135567,
+   "length": 635
+  },
+  {
+   "seed": 10107,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9908753854825603,
+   "length": 416
+  },
+  {
+   "seed": 10108,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9886491152433813,
+   "length": 485
+  },
+  {
+   "seed": 10109,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.802619407812387,
+   "length": 429
+  },
+  {
+   "seed": 10110,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.42858542501939556,
+   "length": 264
+  },
+  {
+   "seed": 10111,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9793812842414586,
+   "length": 352
+  },
+  {
+   "seed": 10112,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9910791721800183,
+   "length": 464
+  },
+  {
+   "seed": 10113,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9819083780757893,
+   "length": 281
+  },
+  {
+   "seed": 10114,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9874938135525244,
+   "length": 519
+  },
+  {
+   "seed": 10115,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9861332207792063,
+   "length": 428
+  },
+  {
+   "seed": 10116,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9910552152971844,
+   "length": 646
+  },
+  {
+   "seed": 10117,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.4278490705799557,
+   "length": 268
+  },
+  {
+   "seed": 10118,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9878170344203404,
+   "length": 383
+  },
+  {
+   "seed": 10119,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.8871774817956252,
+   "length": 392
+  },
+  {
+   "seed": 10120,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9888885314465476,
+   "length": 567
+  },
+  {
+   "seed": 10121,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.7357116902634786,
+   "length": 311
+  },
+  {
+   "seed": 10122,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.5650366944674347,
+   "length": 248
+  },
+  {
+   "seed": 10123,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9820234525250624,
+   "length": 432
+  },
+  {
+   "seed": 10124,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9829051255643797,
+   "length": 403
+  },
+  {
+   "seed": 10125,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.6750521631260907,
+   "length": 282
+  },
+  {
+   "seed": 10126,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.6422948711001337,
+   "length": 341
+  },
+  {
+   "seed": 10127,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9896173681661953,
+   "length": 343
+  },
+  {
+   "seed": 10128,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9820941888249364,
+   "length": 320
+  },
+  {
+   "seed": 10129,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9782507980975097,
+   "length": 249
+  },
+  {
+   "seed": 10130,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.6366417432633291,
+   "length": 452
+  },
+  {
+   "seed": 10131,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.7482958897821876,
+   "length": 338
+  },
+  {
+   "seed": 10132,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.6834604195159095,
+   "length": 330
+  },
+  {
+   "seed": 10133,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.34702622185726817,
+   "length": 166
+  },
+  {
+   "seed": 10134,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9889582633934779,
+   "length": 488
+  },
+  {
+   "seed": 10135,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.5620243657411845,
+   "length": 221
+  },
+  {
+   "seed": 10136,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9843667378868607,
+   "length": 344
+  },
+  {
+   "seed": 10137,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.7372734009659235,
+   "length": 301
+  },
+  {
+   "seed": 10138,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9861687870477903,
+   "length": 412
+  },
+  {
+   "seed": 10139,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9837779322899969,
+   "length": 385
+  },
+  {
+   "seed": 10140,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9928222642535033,
+   "length": 591
+  },
+  {
+   "seed": 10141,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.4253829691425162,
+   "length": 221
+  },
+  {
+   "seed": 10142,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.48798740239883787,
+   "length": 224
+  },
+  {
+   "seed": 10143,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.38058066860558926,
+   "length": 206
+  },
+  {
+   "seed": 10144,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.44553504638724933,
+   "length": 182
+  },
+  {
+   "seed": 10145,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9902713965388508,
+   "length": 574
+  },
+  {
+   "seed": 10146,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9900676872554641,
+   "length": 552
+  },
+  {
+   "seed": 10147,
+   "success": false,
+   "crash": true,
+   "out_of_road": false,
+   "route_completion": 0.20079302433953494,
+   "length": 100
+  },
+  {
+   "seed": 10148,
+   "success": true,
+   "crash": false,
+   "out_of_road": false,
+   "route_completion": 0.9863526489522458,
+   "length": 422
+  },
+  {
+   "seed": 10149,
+   "success": false,
+   "crash": false,
+   "out_of_road": true,
+   "route_completion": 0.7034414061731884,
+   "length": 307
+  }
+ ]
+}

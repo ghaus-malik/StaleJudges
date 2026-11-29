@@ -1,0 +1,188 @@
+[
+ {
+  "id": "g0_teacher",
+  "gen": 0,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/teacher.npz"
+  }
+ },
+ {
+  "id": "g0_teacher_noise15",
+  "gen": 0,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/teacher.npz",
+   "noise": 0.15
+  }
+ },
+ {
+  "id": "g0_teacher_noise35",
+  "gen": 0,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/teacher.npz",
+   "noise": 0.35
+  }
+ },
+ {
+  "id": "g0_bc25",
+  "gen": 0,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/bc25.npz"
+  }
+ },
+ {
+  "id": "g0_bc100",
+  "gen": 0,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/bc100.npz"
+  }
+ },
+ {
+  "id": "g0_bc100_early",
+  "gen": 0,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/bc100_early.npz"
+  }
+ },
+ {
+  "id": "g1_dag1_bc25",
+  "gen": 1,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/dag1_bc25.npz"
+  }
+ },
+ {
+  "id": "g1_dag1_bc100",
+  "gen": 1,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/dag1_bc100.npz"
+  }
+ },
+ {
+  "id": "g1_dag1_early",
+  "gen": 1,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/dag1_early.npz"
+  }
+ },
+ {
+  "id": "g1_dag1_bc25_s1",
+  "gen": 1,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/dag1_bc25_s1.npz"
+  }
+ },
+ {
+  "id": "g1_dag1_bc100_noise10",
+  "gen": 1,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/dag1_bc100.npz",
+   "noise": 0.1
+  }
+ },
+ {
+  "id": "g2_dag2_bc25",
+  "gen": 2,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/dag2_bc25.npz"
+  }
+ },
+ {
+  "id": "g2_dag2_bc100",
+  "gen": 2,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/dag2_bc100.npz"
+  }
+ },
+ {
+  "id": "g2_dag2_early",
+  "gen": 2,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/dag2_early.npz"
+  }
+ },
+ {
+  "id": "g2_dag2_bc25_s1",
+  "gen": 2,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/dag2_bc25_s1.npz"
+  }
+ },
+ {
+  "id": "g2_dag2_bc100_noise10",
+  "gen": 2,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/dag2_bc100.npz",
+   "noise": 0.1
+  }
+ },
+ {
+  "id": "g4_teacher_lag3",
+  "gen": 4,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/teacher.npz",
+   "lag": 3
+  }
+ },
+ {
+  "id": "g4_teacher_steerbias",
+  "gen": 4,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/teacher.npz",
+   "bias": [
+    0.12,
+    0.0
+   ]
+  }
+ },
+ {
+  "id": "g4_teacher_aggressive",
+  "gen": 4,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/teacher.npz",
+   "bias": [
+    0.0,
+    0.35
+   ]
+  }
+ },
+ {
+  "id": "g4_bc100_lag2",
+  "gen": 4,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/bc100.npz",
+   "lag": 2
+  }
+ },
+ {
+  "id": "g4_dag2_timid",
+  "gen": 4,
+  "spec": {
+   "type": "mlp",
+   "ckpt": "checkpoints/dag2_bc100.npz",
+   "bias": [
+    0.0,
+    -0.45
+   ]
+  }
+ }
+]

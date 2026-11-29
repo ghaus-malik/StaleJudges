@@ -1,0 +1,13 @@
+gymnasium==0.29.1
+h5py==3.16.0
+ImageIO==2.38.0
+imageio-ffmpeg==0.8.1
+matplotlib==3.10.9
+metadrive-simulator==0.4.3
+numpy==1.26.4
+pandas==2.3.3
+pillow==12.3.0
+scikit-learn==1.7.2
+scipy==1.15.3
+stable_baselines3==2.7.0
+torch==2.8.0+cu128

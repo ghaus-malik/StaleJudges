@@ -1,0 +1,34 @@
+[
+ {
+  "id": "g3_ppo_500k",
+  "gen": 3,
+  "spec": {
+   "type": "sb3",
+   "ckpt": "checkpoints/ppo_500k.zip"
+  }
+ },
+ {
+  "id": "g3_ppo_1000k",
+  "gen": 3,
+  "spec": {
+   "type": "sb3",
+   "ckpt": "checkpoints/ppo_1000k.zip"
+  }
+ },
+ {
+  "id": "g3_ppo_2000k",
+  "gen": 3,
+  "spec": {
+   "type": "sb3",
+   "ckpt": "checkpoints/ppo_2000k.zip"
+  }
+ },
+ {
+  "id": "g3_ppo_3000k",
+  "gen": 3,
+  "spec": {
+   "type": "sb3",
+   "ckpt": "checkpoints/ppo_3000k.zip"
+  }
+ }
+]

@@ -1,0 +1,414 @@
+18:12:38 timeline: 21 policies, generations [0, 1, 2, 4], 150 start states
+18:12:52     wm member0 steps 5831 nll -2.977 bce 0.0010
+18:14:02   frozen B50 s0 state 0 scored (21s)
+18:14:02 done frozen B50 s0 in 22s
+18:14:16     wm member0 steps 5831 nll -2.977 bce 0.0010
+18:15:27   naive B50 s0 state 0 scored (22s)
+18:16:25   naive B50 s0 state 1 scored (80s)
+18:17:10   naive B50 s0 state 2 scored (125s)
+18:17:47 timeline: 21 policies, generations [0, 1, 2, 4], 1150 start states
+18:18:02     wm member0 steps 5831 nll -2.977 bce 0.0010
+18:19:02   frozen B50 s0 state 0 scored (10s)
+18:19:03 done frozen B50 s0 in 11s
+18:19:04 timeline: 21 policies, generations [0, 1, 2, 4], 1150 start states
+18:19:26     wm member0 steps 5831 nll -2.977 bce 0.0010
+18:21:06   frozen B50 s0 state 0 scored (20s)
+18:21:08 done frozen B50 s0 in 22s
+18:35:15 timeline: 21 policies, generations [0, 1, 2, 4], 1150 start states
+18:35:15 timeline: 21 policies, generations [0, 1, 2, 4], 1150 start states
+18:35:36     wm member0 steps 6694 nll 0.451 bce 0.0020
+18:35:43     wm member0 steps 5831 nll 0.392 bce 0.0005
+18:37:00   frozen B50 s0 state 0 scored (12s)
+18:37:01 done frozen B50 s0 in 13s
+18:37:02 timeline: 21 policies, generations [0, 1, 2, 4], 1150 start states
+18:37:23     wm member0 steps 6694 nll 0.451 bce 0.0020
+18:37:40   frozen B50 s0 state 0 scored (12s)
+18:37:41 done frozen B50 s0 in 12s
+18:37:43 timeline: 21 policies, generations [0, 1, 2, 4], 1150 start states
+18:38:10     wm member0 steps 5831 nll 0.392 bce 0.0005
+18:39:01   frozen B50 s0 state 0 scored (24s)
+18:39:02 done frozen B50 s0 in 25s
+18:40:13   frozen B50 s0 state 0 scored (22s)
+18:40:14 done frozen B50 s0 in 22s
+18:43:08 timeline: 21 policies, generations [0, 1, 2, 4], 1150 start states
+18:43:08 timeline: 21 policies, generations [0, 1, 2, 4], 1150 start states
+18:43:28     wm member0 steps 5831 nll 0.392 bce 0.0005
+18:43:28     wm member0 steps 5831 nll 0.392 bce 0.0005
+18:45:02   frozen B50 s0 state 0 scored (29s)
+18:45:03 done frozen B50 s0 in 30s
+18:45:05   replay_uni B50 s0 state 0 scored (30s)
+18:45:20     wm member0 steps 5831 nll 0.392 bce 0.0005
+18:46:01   replay_uni B50 s0 state 1 scored (86s)
+18:46:49   naive B50 s0 state 0 scored (25s)
+18:47:02   replay_uni B50 s0 state 2 scored (146s)
+18:47:39   naive B50 s0 state 1 scored (74s)
+18:48:00   replay_uni B50 s0 state 3 scored (205s)
+18:48:00 done replay_uni B50 s0 in 205s
+18:48:19     wm member0 steps 5831 nll 0.392 bce 0.0005
+18:48:30   naive B50 s0 state 2 scored (125s)
+18:49:17   naive B50 s0 state 3 scored (172s)
+18:49:17 done naive B50 s0 in 172s
+18:49:33     wm member0 steps 5831 nll 0.392 bce 0.0005
+18:49:52   replay_conf B50 s0 state 0 scored (22s)
+18:50:46   replay_conf B50 s0 state 1 scored (76s)
+18:51:03   retrain B50 s0 state 0 scored (24s)
+18:51:44   replay_conf B50 s0 state 2 scored (134s)
+18:52:40   replay_conf B50 s0 state 3 scored (190s)
+18:52:40 done replay_conf B50 s0 in 190s
+18:52:57   retrain B50 s0 state 1 scored (139s)
+18:52:59     wm member0 steps 5831 nll 0.416 bce 0.0005
+18:54:24   replay_uni B50 s1 state 0 scored (23s)
+18:54:46   retrain B50 s0 state 2 scored (247s)
+18:55:21   replay_uni B50 s1 state 1 scored (79s)
+18:56:14   replay_uni B50 s1 state 2 scored (133s)
+18:56:43   retrain B50 s0 state 3 scored (364s)
+18:56:43 done retrain B50 s0 in 364s
+18:57:00     wm member0 steps 5831 nll 0.416 bce 0.0005
+18:57:12   replay_uni B50 s1 state 3 scored (191s)
+18:57:12 done replay_uni B50 s1 in 191s
+18:57:29     wm member0 steps 5831 nll 0.416 bce 0.0005
+18:58:24   frozen B50 s1 state 0 scored (20s)
+18:58:24 done frozen B50 s1 in 21s
+18:58:40     wm member0 steps 5831 nll 0.416 bce 0.0005
+18:58:58   replay_conf B50 s1 state 0 scored (21s)
+18:59:51   replay_conf B50 s1 state 1 scored (75s)
+19:00:09   naive B50 s1 state 0 scored (24s)
+19:00:49   replay_conf B50 s1 state 2 scored (133s)
+19:01:00   naive B50 s1 state 1 scored (75s)
+19:01:57   replay_conf B50 s1 state 3 scored (201s)
+19:01:57 done replay_conf B50 s1 in 201s
+19:02:02   naive B50 s1 state 2 scored (137s)
+19:02:14     wm member0 steps 5831 nll 0.409 bce 0.0002
+19:02:47   naive B50 s1 state 3 scored (182s)
+19:02:47 done naive B50 s1 in 182s
+19:03:03     wm member0 steps 5831 nll 0.416 bce 0.0005
+19:03:43   replay_uni B50 s2 state 0 scored (21s)
+19:04:31   retrain B50 s1 state 0 scored (25s)
+19:04:42   replay_uni B50 s2 state 1 scored (80s)
+19:05:36   replay_uni B50 s2 state 2 scored (135s)
+19:06:28   retrain B50 s1 state 1 scored (143s)
+19:06:37   replay_uni B50 s2 state 3 scored (196s)
+19:06:37 done replay_uni B50 s2 in 196s
+19:06:53     wm member0 steps 5831 nll 0.409 bce 0.0002
+19:08:17   replay_conf B50 s2 state 0 scored (22s)
+19:08:26   retrain B50 s1 state 2 scored (260s)
+19:09:12   replay_conf B50 s2 state 1 scored (77s)
+19:10:10   replay_conf B50 s2 state 2 scored (134s)
+19:10:24   retrain B50 s1 state 3 scored (378s)
+19:10:24 done retrain B50 s1 in 378s
+19:10:39     wm member0 steps 5831 nll 0.409 bce 0.0002
+19:11:04   replay_conf B50 s2 state 3 scored (189s)
+19:11:04 done replay_conf B50 s2 in 189s
+19:12:00   frozen B50 s2 state 0 scored (20s)
+19:12:00 done frozen B50 s2 in 21s
+19:12:15     wm member0 steps 5831 nll 0.409 bce 0.0002
+19:13:30   naive B50 s2 state 0 scored (20s)
+19:14:13   naive B50 s2 state 1 scored (63s)
+19:14:56   naive B50 s2 state 2 scored (106s)
+19:15:38   naive B50 s2 state 3 scored (148s)
+19:15:38 done naive B50 s2 in 148s
+19:15:54     wm member0 steps 5831 nll 0.409 bce 0.0002
+19:17:09   retrain B50 s2 state 0 scored (20s)
+19:18:40   retrain B50 s2 state 1 scored (111s)
+19:20:15   retrain B50 s2 state 2 scored (206s)
+19:21:48   retrain B50 s2 state 3 scored (299s)
+19:21:48 done retrain B50 s2 in 299s
+20:39:38 timeline: 25 policies, generations [0, 1, 2, 3, 4], 1150 start states
+20:39:38 timeline: 25 policies, generations [0, 1, 2, 3, 4], 1150 start states
+20:39:38 timeline: 25 policies, generations [0, 1, 2, 3, 4], 1150 start states
+20:39:38 timeline: 25 policies, generations [0, 1, 2, 3, 4], 1150 start states
+20:39:55     wm member0 steps 5831 nll 0.392 bce 0.0005
+20:39:56     wm member0 steps 5831 nll 0.392 bce 0.0005
+20:39:56     wm member0 steps 5831 nll 0.392 bce 0.0005
+20:39:56     wm member0 steps 5831 nll 0.392 bce 0.0005
+20:41:42   replay_uni B150 s0 state 0 scored (41s)
+20:41:43   frozen B50 s0 state 0 scored (43s)
+20:41:44 done frozen B50 s0 in 43s
+20:41:44   naive B150 s0 state 0 scored (43s)
+20:41:45   replay_uni B50 s0 state 0 scored (43s)
+20:42:03     wm member0 steps 5831 nll 0.392 bce 0.0005
+20:42:53   naive B150 s0 state 1 scored (112s)
+20:42:55   replay_uni B150 s0 state 1 scored (114s)
+20:42:57   replay_uni B50 s0 state 1 scored (116s)
+20:43:50   naive B50 s0 state 0 scored (36s)
+20:44:04   naive B150 s0 state 2 scored (183s)
+20:44:09   replay_uni B150 s0 state 2 scored (189s)
+20:44:11   replay_uni B50 s0 state 2 scored (190s)
+20:44:51   naive B50 s0 state 1 scored (97s)
+20:45:17   naive B150 s0 state 3 scored (256s)
+20:45:18   replay_uni B150 s0 state 3 scored (257s)
+20:45:26   replay_uni B50 s0 state 3 scored (265s)
+20:45:55   naive B50 s0 state 2 scored (161s)
+20:46:26   naive B150 s0 state 4 scored (325s)
+20:46:26 done naive B150 s0 in 325s
+20:46:36   replay_uni B150 s0 state 4 scored (335s)
+20:46:36 done replay_uni B150 s0 in 335s
+20:46:40   replay_uni B50 s0 state 4 scored (338s)
+20:46:40 done replay_uni B50 s0 in 338s
+20:46:45     wm member0 steps 5831 nll 0.392 bce 0.0005
+20:46:54     wm member0 steps 5831 nll 0.392 bce 0.0005
+20:46:59     wm member0 steps 5831 nll 0.392 bce 0.0005
+20:47:01   naive B50 s0 state 3 scored (227s)
+20:48:01   naive B50 s0 state 4 scored (287s)
+20:48:01 done naive B50 s0 in 287s
+20:48:20     wm member0 steps 5831 nll 0.392 bce 0.0005
+20:48:32   retrain B150 s0 state 0 scored (37s)
+20:48:43   replay_conf B150 s0 state 0 scored (39s)
+20:48:51   replay_conf B50 s0 state 0 scored (42s)
+20:49:54   replay_conf B150 s0 state 1 scored (111s)
+20:50:04   replay_conf B50 s0 state 1 scored (115s)
+20:50:11   retrain B50 s0 state 0 scored (39s)
+20:50:54   retrain B150 s0 state 1 scored (178s)
+20:51:08   replay_conf B150 s0 state 2 scored (184s)
+20:51:16   replay_conf B50 s0 state 2 scored (187s)
+20:52:19   replay_conf B150 s0 state 3 scored (255s)
+20:52:23   retrain B50 s0 state 1 scored (172s)
+20:52:27   replay_conf B50 s0 state 3 scored (258s)
+20:53:26   replay_conf B150 s0 state 4 scored (322s)
+20:53:26 done replay_conf B150 s0 in 322s
+20:53:41   retrain B150 s0 state 2 scored (346s)
+20:53:42   replay_conf B50 s0 state 4 scored (333s)
+20:53:42 done replay_conf B50 s0 in 333s
+20:53:45     wm member0 steps 5831 nll 0.416 bce 0.0005
+20:54:01     wm member0 steps 5831 nll 0.416 bce 0.0005
+20:54:33   retrain B50 s0 state 2 scored (302s)
+20:55:23   replay_uni B150 s1 state 0 scored (32s)
+20:55:49   replay_uni B50 s1 state 0 scored (34s)
+20:56:20   retrain B150 s0 state 3 scored (505s)
+20:56:40   replay_uni B150 s1 state 1 scored (108s)
+20:56:49   retrain B50 s0 state 3 scored (437s)
+20:57:05   replay_uni B50 s1 state 1 scored (110s)
+20:57:47   replay_uni B150 s1 state 2 scored (176s)
+20:58:14   replay_uni B50 s1 state 2 scored (179s)
+20:58:53   replay_uni B150 s1 state 3 scored (241s)
+20:59:14   retrain B50 s0 state 4 scored (583s)
+20:59:14 done retrain B50 s0 in 583s
+20:59:20   retrain B150 s0 state 4 scored (685s)
+20:59:20 done retrain B150 s0 in 685s
+20:59:27   replay_uni B50 s1 state 3 scored (251s)
+20:59:33     wm member0 steps 5831 nll 0.416 bce 0.0005
+20:59:41     wm member0 steps 5831 nll 0.416 bce 0.0005
+21:00:01   replay_uni B150 s1 state 4 scored (310s)
+21:00:01 done replay_uni B150 s1 in 310s
+21:00:20     wm member0 steps 5831 nll 0.416 bce 0.0005
+21:00:34   replay_uni B50 s1 state 4 scored (319s)
+21:00:34 done replay_uni B50 s1 in 319s
+21:00:52     wm member0 steps 5831 nll 0.416 bce 0.0005
+21:01:21   frozen B50 s1 state 0 scored (37s)
+21:01:22 done frozen B50 s1 in 37s
+21:01:37   naive B150 s1 state 0 scored (40s)
+21:01:40     wm member0 steps 5831 nll 0.416 bce 0.0005
+21:02:02   replay_conf B150 s1 state 0 scored (32s)
+21:02:38   replay_conf B50 s1 state 0 scored (33s)
+21:02:47   naive B150 s1 state 1 scored (111s)
+21:03:15   replay_conf B150 s1 state 1 scored (105s)
+21:03:30   naive B50 s1 state 0 scored (39s)
+21:03:55   replay_conf B50 s1 state 1 scored (109s)
+21:04:02   naive B150 s1 state 2 scored (186s)
+21:04:28   replay_conf B150 s1 state 2 scored (178s)
+21:04:42   naive B50 s1 state 1 scored (111s)
+21:05:15   replay_conf B50 s1 state 2 scored (189s)
+21:05:16   naive B150 s1 state 3 scored (260s)
+21:05:41   replay_conf B150 s1 state 3 scored (251s)
+21:05:45   naive B50 s1 state 2 scored (174s)
+21:06:27   naive B150 s1 state 4 scored (330s)
+21:06:27 done naive B150 s1 in 330s
+21:06:32   replay_conf B50 s1 state 3 scored (266s)
+21:06:48     wm member0 steps 5831 nll 0.416 bce 0.0005
+21:06:48   naive B50 s1 state 3 scored (237s)
+21:06:56   replay_conf B150 s1 state 4 scored (326s)
+21:06:56 done replay_conf B150 s1 in 326s
+21:07:14     wm member0 steps 5831 nll 0.409 bce 0.0002
+21:07:38   replay_conf B50 s1 state 4 scored (332s)
+21:07:38 done replay_conf B50 s1 in 332s
+21:07:55   naive B50 s1 state 4 scored (304s)
+21:07:55 done naive B50 s1 in 304s
+21:07:57     wm member0 steps 5831 nll 0.409 bce 0.0002
+21:08:14     wm member0 steps 5831 nll 0.416 bce 0.0005
+21:08:36   retrain B150 s1 state 0 scored (32s)
+21:08:56   replay_uni B150 s2 state 0 scored (32s)
+21:09:46   replay_uni B50 s2 state 0 scored (37s)
+21:10:05   retrain B50 s1 state 0 scored (39s)
+21:10:08   replay_uni B150 s2 state 1 scored (104s)
+21:10:59   retrain B150 s1 state 1 scored (176s)
+21:11:02   replay_uni B50 s2 state 1 scored (113s)
+21:11:14   replay_uni B150 s2 state 2 scored (170s)
+21:12:13   replay_uni B50 s2 state 2 scored (184s)
+21:12:19   retrain B50 s1 state 1 scored (173s)
+21:12:24   replay_uni B150 s2 state 3 scored (240s)
+21:13:21   replay_uni B50 s2 state 3 scored (252s)
+21:13:30   replay_uni B150 s2 state 4 scored (306s)
+21:13:30 done replay_uni B150 s2 in 306s
+21:13:38   retrain B150 s1 state 2 scored (335s)
+21:13:48     wm member0 steps 5831 nll 0.409 bce 0.0002
+21:14:34   retrain B50 s1 state 2 scored (308s)
+21:14:34   replay_uni B50 s2 state 4 scored (325s)
+21:14:34 done replay_uni B50 s2 in 325s
+21:14:52     wm member0 steps 5831 nll 0.409 bce 0.0002
+21:15:23   replay_conf B150 s2 state 0 scored (30s)
+21:16:19   retrain B150 s1 state 3 scored (496s)
+21:16:35   replay_conf B150 s2 state 1 scored (102s)
+21:16:47   retrain B50 s1 state 3 scored (441s)
+21:16:47   replay_conf B50 s2 state 0 scored (41s)
+21:17:45   replay_conf B150 s2 state 2 scored (172s)
+21:17:59   replay_conf B50 s2 state 1 scored (113s)
+21:18:54   replay_conf B150 s2 state 3 scored (241s)
+21:19:13   replay_conf B50 s2 state 2 scored (187s)
+21:19:13   retrain B50 s1 state 4 scored (587s)
+21:19:13 done retrain B50 s1 in 587s
+21:19:26   retrain B150 s1 state 4 scored (682s)
+21:19:26 done retrain B150 s1 in 682s
+21:19:33     wm member0 steps 5831 nll 0.409 bce 0.0002
+21:19:47     wm member0 steps 5831 nll 0.409 bce 0.0002
+21:20:03   replay_conf B150 s2 state 4 scored (310s)
+21:20:03 done replay_conf B150 s2 in 310s
+21:20:22     wm member0 steps 5831 nll 0.478 bce 0.0016
+21:20:23   replay_conf B50 s2 state 3 scored (257s)
+21:21:15   frozen B50 s2 state 0 scored (32s)
+21:21:16 done frozen B50 s2 in 32s
+21:21:35   replay_conf B50 s2 state 4 scored (329s)
+21:21:35 done replay_conf B50 s2 in 329s
+21:21:36     wm member0 steps 5831 nll 0.409 bce 0.0002
+21:21:38   naive B150 s2 state 0 scored (34s)
+21:21:55     wm member0 steps 5831 nll 0.478 bce 0.0016
+21:22:04   replay_uni B150 s3 state 0 scored (31s)
+21:22:40   naive B150 s2 state 1 scored (96s)
+21:23:13   replay_uni B150 s3 state 1 scored (100s)
+21:23:31   naive B50 s2 state 0 scored (41s)
+21:23:50   naive B150 s2 state 2 scored (166s)
+21:23:51   replay_uni B50 s3 state 0 scored (42s)
+21:24:23   replay_uni B150 s3 state 2 scored (170s)
+21:24:44   naive B50 s2 state 1 scored (114s)
+21:25:03   naive B150 s2 state 3 scored (239s)
+21:25:20   replay_uni B50 s3 state 1 scored (131s)
+21:25:36   replay_uni B150 s3 state 3 scored (243s)
+21:25:53   naive B50 s2 state 2 scored (183s)
+21:26:07   naive B150 s2 state 4 scored (303s)
+21:26:07 done naive B150 s2 in 303s
+21:26:25     wm member0 steps 5831 nll 0.409 bce 0.0002
+21:26:39   replay_uni B50 s3 state 2 scored (210s)
+21:26:54   replay_uni B150 s3 state 4 scored (322s)
+21:26:54 done replay_uni B150 s3 in 322s
+21:26:59   naive B50 s2 state 3 scored (249s)
+21:27:11     wm member0 steps 5831 nll 0.478 bce 0.0016
+21:27:51   replay_uni B50 s3 state 3 scored (282s)
+21:28:09   naive B50 s2 state 4 scored (319s)
+21:28:09 done naive B50 s2 in 319s
+21:28:17   retrain B150 s2 state 0 scored (39s)
+21:28:28     wm member0 steps 5831 nll 0.409 bce 0.0002
+21:28:56   replay_conf B150 s3 state 0 scored (36s)
+21:29:02   replay_uni B50 s3 state 4 scored (352s)
+21:29:02 done replay_uni B50 s3 in 352s
+21:29:19     wm member0 steps 5831 nll 0.478 bce 0.0016
+21:30:03   replay_conf B150 s3 state 1 scored (103s)
+21:30:10   retrain B50 s2 state 0 scored (34s)
+21:30:35   retrain B150 s2 state 1 scored (177s)
+21:31:09   replay_conf B50 s3 state 0 scored (35s)
+21:31:20   replay_conf B150 s3 state 2 scored (180s)
+21:32:20   retrain B50 s2 state 1 scored (165s)
+21:32:24   replay_conf B50 s3 state 1 scored (110s)
+21:32:36   replay_conf B150 s3 state 3 scored (256s)
+21:33:14   retrain B150 s2 state 2 scored (337s)
+21:33:38   replay_conf B50 s3 state 2 scored (184s)
+21:33:47   replay_conf B150 s3 state 4 scored (328s)
+21:33:47 done replay_conf B150 s3 in 328s
+21:34:05     wm member0 steps 5831 nll 0.440 bce 0.0013
+21:34:27   retrain B50 s2 state 2 scored (292s)
+21:34:48   replay_conf B50 s3 state 3 scored (254s)
+21:35:49   replay_uni B150 s4 state 0 scored (33s)
+21:36:00   replay_conf B50 s3 state 4 scored (326s)
+21:36:00 done replay_conf B50 s3 in 326s
+21:36:04   retrain B150 s2 state 3 scored (506s)
+21:36:20     wm member0 steps 5831 nll 0.440 bce 0.0013
+21:36:40   retrain B50 s2 state 3 scored (424s)
+21:36:56   replay_uni B150 s4 state 1 scored (100s)
+21:38:02   replay_uni B150 s4 state 2 scored (166s)
+21:38:09   replay_uni B50 s4 state 0 scored (39s)
+21:38:58   retrain B150 s2 state 4 scored (680s)
+21:38:58 done retrain B150 s2 in 680s
+21:39:06   retrain B50 s2 state 4 scored (571s)
+21:39:06 done retrain B50 s2 in 571s
+21:39:16     wm member0 steps 5831 nll 0.478 bce 0.0016
+21:39:20   replay_uni B50 s4 state 1 scored (110s)
+21:39:20   replay_uni B150 s4 state 3 scored (244s)
+21:39:23     wm member0 steps 5831 nll 0.478 bce 0.0016
+21:40:36   replay_uni B150 s4 state 4 scored (320s)
+21:40:36 done replay_uni B150 s4 in 320s
+21:40:36   replay_uni B50 s4 state 2 scored (186s)
+21:40:54     wm member0 steps 5831 nll 0.440 bce 0.0013
+21:41:05   naive B150 s3 state 0 scored (39s)
+21:41:10   frozen B50 s3 state 0 scored (40s)
+21:41:11 done frozen B50 s3 in 41s
+21:41:29     wm member0 steps 5831 nll 0.478 bce 0.0016
+21:41:41   replay_uni B50 s4 state 3 scored (251s)
+21:42:11   naive B150 s3 state 1 scored (104s)
+21:42:46   replay_conf B150 s4 state 0 scored (40s)
+21:42:53   replay_uni B50 s4 state 4 scored (323s)
+21:42:53 done replay_uni B50 s4 in 323s
+21:43:11     wm member0 steps 5831 nll 0.440 bce 0.0013
+21:43:20   naive B150 s3 state 2 scored (173s)
+21:43:22   naive B50 s3 state 0 scored (42s)
+21:43:55   replay_conf B150 s4 state 1 scored (109s)
+21:44:30   naive B50 s3 state 1 scored (111s)
+21:44:32   naive B150 s3 state 3 scored (245s)
+21:45:01   replay_conf B50 s4 state 0 scored (37s)
+21:45:11   replay_conf B150 s4 state 2 scored (185s)
+21:45:36   naive B50 s3 state 2 scored (177s)
+21:45:42   naive B150 s3 state 4 scored (316s)
+21:45:42 done naive B150 s3 in 316s
+21:46:02     wm member0 steps 5831 nll 0.478 bce 0.0016
+21:46:18   replay_conf B50 s4 state 1 scored (115s)
+21:46:19   replay_conf B150 s4 state 3 scored (253s)
+21:46:36   naive B50 s3 state 3 scored (237s)
+21:47:28   replay_conf B50 s4 state 2 scored (185s)
+21:47:38   replay_conf B150 s4 state 4 scored (332s)
+21:47:38 done replay_conf B150 s4 in 332s
+21:47:41   naive B50 s3 state 4 scored (302s)
+21:47:41 done naive B50 s3 in 302s
+21:47:50   retrain B150 s3 state 0 scored (33s)
+21:47:57     wm member0 steps 5831 nll 0.478 bce 0.0016
+21:48:33   replay_conf B50 s4 state 3 scored (249s)
+21:49:23   retrain B50 s3 state 0 scored (29s)
+21:49:42   replay_conf B50 s4 state 4 scored (319s)
+21:49:42 done replay_conf B50 s4 in 319s
+21:50:06   retrain B150 s3 state 1 scored (169s)
+21:51:00   retrain B50 s3 state 1 scored (126s)
+21:52:03   retrain B150 s3 state 2 scored (286s)
+21:52:39   retrain B50 s3 state 2 scored (225s)
+21:54:04   retrain B150 s3 state 3 scored (407s)
+21:54:15   retrain B50 s3 state 3 scored (322s)
+21:55:52   retrain B50 s3 state 4 scored (419s)
+21:55:52 done retrain B50 s3 in 419s
+21:56:07     wm member0 steps 5831 nll 0.440 bce 0.0013
+21:56:16   retrain B150 s3 state 4 scored (539s)
+21:56:16 done retrain B150 s3 in 539s
+21:56:29     wm member0 steps 5831 nll 0.440 bce 0.0013
+21:57:24   frozen B50 s4 state 0 scored (28s)
+21:57:24 done frozen B50 s4 in 28s
+21:57:39     wm member0 steps 5831 nll 0.440 bce 0.0013
+21:57:51   naive B150 s4 state 0 scored (28s)
+21:58:41   naive B150 s4 state 1 scored (78s)
+21:58:58   naive B50 s4 state 0 scored (28s)
+21:59:34   naive B150 s4 state 2 scored (132s)
+21:59:51   naive B50 s4 state 1 scored (80s)
+22:00:27   naive B150 s4 state 3 scored (184s)
+22:00:41   naive B50 s4 state 2 scored (131s)
+22:01:19   naive B150 s4 state 4 scored (236s)
+22:01:19 done naive B150 s4 in 236s
+22:01:31   naive B50 s4 state 3 scored (181s)
+22:01:33     wm member0 steps 5831 nll 0.440 bce 0.0013
+22:02:18   naive B50 s4 state 4 scored (228s)
+22:02:18 done naive B50 s4 in 228s
+22:02:31     wm member0 steps 5831 nll 0.440 bce 0.0013
+22:02:56   retrain B150 s4 state 0 scored (29s)
+22:03:51   retrain B50 s4 state 0 scored (28s)
+22:04:42   retrain B150 s4 state 1 scored (135s)
+22:05:25   retrain B50 s4 state 1 scored (122s)
+22:06:42   retrain B150 s4 state 2 scored (255s)
+22:07:03   retrain B50 s4 state 2 scored (220s)
+22:08:39   retrain B50 s4 state 3 scored (316s)
+22:08:41   retrain B150 s4 state 3 scored (374s)
+22:10:16   retrain B50 s4 state 4 scored (413s)
+22:10:16 done retrain B50 s4 in 413s
+22:10:47   retrain B150 s4 state 4 scored (500s)
+22:10:47 done retrain B150 s4 in 500s
